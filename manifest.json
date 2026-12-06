@@ -1,0 +1,34 @@
+{
+  "slug": "cashflowiq-executive-forecast-kpi-suite",
+  "name": "CashFlowIQ Executive Forecast & KPI Suite",
+  "platform": "bigquery_data",
+  "niche": "Google Cloud BigQuery AI/ML & Executive BI • FinOps Cashflow & KPI",
+  "pitch_summary": "Reduces cash‑flow variance by up to 27% and cuts KPI reporting latency from days to minutes by auto‑generating 12‑month forecasts and anomaly alerts via a single BigQuery‑driven API.",
+  "price_display": "$149/mo",
+  "actions": [
+    "forecast_cashflow",
+    "detect_anomaly",
+    "score_executive_kpi"
+  ],
+  "sample_payload": {
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "channel_ids": [
+      "stripe",
+      "asaas",
+      "blinq",
+      "shopee"
+    ],
+    "historical_revenue": 12500000,
+    "anomaly_threshold_pct": 15,
+    "include_confidence_interval": true
+  },
+  "scopes": [
+    "https://www.googleapis.com/auth/bigquery",
+    "https://www.googleapis.com/auth/cloud-platform",
+    "https://www.googleapis.com/auth/userinfo.email"
+  ],
+  "payment_url": "https://buy.stripe.com/9B6cN7gMF5u2aWobAn9N01M"
+}
